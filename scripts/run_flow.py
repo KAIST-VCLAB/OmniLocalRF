@@ -53,7 +53,7 @@ if __name__ == '__main__':
     parser.add_argument('--raft_model', default='models/raft-things.pth', help="[RAFT] restore checkpoint")
     parser.add_argument('--small', action='store_true', help='[RAFT] use small model')
     parser.add_argument('--mixed_precision', action='store_true', help='[RAFT] use mixed precision')
-    parser.add_argument('--alternate_corr', action='store_true', help='[RAFT] use efficent correlation implementation')
+    parser.add_argument('--alternate_corr', action='store_true', help='[RAFT] use efficient correlation implementation')
     args = parser.parse_args()
 
     # Initialize optical flow model

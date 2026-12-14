@@ -230,7 +230,7 @@ class TensorVMSplit(TensorBase):
         )
 
         self.update_stepSize(res_target)
-        print(f"upsamping to {res_target}")
+        print(f"upsampling to {res_target}")
 
     @torch.no_grad()
     def shrink(self, new_aabb):

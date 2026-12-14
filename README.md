@@ -47,7 +47,7 @@ bash scripts/preprocess_syn.sh
 
 
 ## Optimization
-We can trian the model by parsing the config file in `config` folder. Please set the data and log directory `datadir, logdir` in the config file for training.
+We can train the model by parsing the config file in `config` folder. Please set the data and log directory `datadir, logdir` in the config file for training.
 ```
 python src/train.py --config ${CONFIG_FILE}
 ```

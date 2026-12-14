@@ -405,7 +405,7 @@ def reconstruction(args):
             test_id=train_test_poses,
         )       
 
-        ## Record iteration after appeind rf for lr_dyn_rf_factor
+        ## Record iteration after appending rf for lr_dyn_rf_factor
         omnilocal_rfs.iter_aft_append_rf += 1
         if len(omnilocal_rfs.tensorfs) < 2:
             if omnilocal_rfs.iter_aft_append_rf > omnilocal_rfs.dyn_block_iter:
@@ -654,7 +654,7 @@ def reconstruction(args):
             writer.add_scalar("train/loss_tv", loss_tv, global_step=iteration)
             writer.add_scalar("train/l1_loss", l1_loss, global_step=iteration)
 
-        # Dynanmic total variation        
+        # Dynamic total variation        
         dyn_tvx, dyn_tvy, dyn_tvt = omnilocal_rfs.get_dyn_tv(frame_begin=train_dataset.active_frames_bounds[0],
                                                             frame_end=train_dataset.active_frames_bounds[1], 
                                                             num_images=train_dataset.num_images)
